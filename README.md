@@ -35,3 +35,7 @@ FEC (Federal Election Commission) bulk data downloads from fec.gov, two files jo
 ## Tools
 
 Python, pandas, matplotlib.
+
+![Median raised by candidate status](figures/median_by_status.png)
+![Top 10 states by money raised](figures/top_states.png)
+![Where campaign money comes from](figures/money_sources.png)
